@@ -32,7 +32,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@cursor/sdk": "1.0.37"
+    "@cursor/sdk": "1.7.0"
   },
   "openclaw": {
     "extensions": [
@@ -47,8 +47,8 @@
     }
   },
   "devDependencies": {
-    "@types/node": "^25.9.9",
-    "typescript": "^7.0.2"
+    "@types/node": "^25.9.13",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "openclaw": ">=2026.7.1"
